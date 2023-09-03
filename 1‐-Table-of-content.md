@@ -5,8 +5,6 @@
 
 [my email](mailto: s444006596@st.uqu.edu.sa)
 
-<div align="left">
-  <a href="https://m.youtube.com/watch?si=dghuZvQhlNAC8BIC&v=WzePMBCHMhA&feature=youtu.be">
-    <img src="https://img.youtube.com/vi/WzePMBCHMhA&feature/0.jpg" style="width:1000%;">
-  </a>
-</div>
+<div align="left"> <a href="https://www.youtube.com/watch?v=WzePMBCHMhA"> <img src="https://img.youtube.com/vi/WzePMBCHMhA/0.jpg" style="width:100%;">
+
+</a> </div>
