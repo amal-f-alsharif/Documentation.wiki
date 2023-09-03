@@ -1,5 +1,5 @@
 # Table of content
-## [1-Functional Documentation](https://github.com/amal-f-alsharif/Documentation/wiki/2/_edit#functional-documentation)
+## [1-Functional Documentation](https://github.com/amal-f-alsharif/Documentation/wiki/2%E2%80%90Functional-Documentation/_edit)
 
 ## [2-Task-oriented Documentation](https://github.com/amal-f-alsharif/Documentation/wiki/3/_edit#task-oriented-documentation)
 
