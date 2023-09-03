@@ -4,8 +4,11 @@
 
 1.Estimate the product using the nearest ‘tens‘ to verify the answer.
  
+
 2.Multiply any one of the numbers by the ‘ones’ digit of the second number.
  
+
 3.Multiply the number by the ‘tens’ digit of the number.
  
+
 4.Finally, add the two partial products to get the final product and verify it with the estimated product.
