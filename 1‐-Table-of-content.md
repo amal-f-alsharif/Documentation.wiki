@@ -1,7 +1,7 @@
 # Table of content
 ## [1-Functional Documentation](https://github.com/amal-f-alsharif/Documentation/wiki/2%E2%80%90Functional-Documentation/_edit)
 
-## [2-Task-oriented Documentation](https://github.com/amal-f-alsharif/Documentation/wiki/3/_edit#task-oriented-documentation)
+## [2-Task-oriented Documentation](https://github.com/amal-f-alsharif/Documentation/wiki/3%E2%80%90Task%E2%80%90oriented-Documentation/_edit)
 
 [my email](mailto: s444006596@st.uqu.edu.sa)
 
