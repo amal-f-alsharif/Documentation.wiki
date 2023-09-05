@@ -3,7 +3,7 @@
 
 ## [2-Task-oriented Documentation](https://github.com/amal-f-alsharif/Documentation/wiki/3%E2%80%90Task%E2%80%90oriented-Documentation/_edit)
 
-[my email](mailto: s444006596@st.uqu.edu.sa)
+[my email](mailto:s444006596@st.uqu.edu.sa)
 
 <div align="left"> <a href="https://www.youtube.com/watch?v=WzePMBCHMhA"> <img src="https://img.youtube.com/vi/WzePMBCHMhA/0.jpg" style="width:100%;">
 
